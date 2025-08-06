@@ -1,0 +1,154 @@
+h1{
+  font-size: 36px;
+  width: 1097px;
+  margin: 40px auto;
+}
+
+body {
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* Container Styles */
+
+.container,
+.container-two,
+.container-three {
+  width: 1097px;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 2px solid #464646;
+  border-radius: 42px;
+  box-sizing: border-box;
+  margin: 40px auto;
+  display: block;
+}
+
+
+.container {
+  height: 405px;
+  text-align: center;
+}
+
+.container-two{
+  height: 250px;
+}
+
+.container-three{
+  height: 250px;
+}
+
+/* Colors Styles */
+
+h3 {
+  text-align: left;
+  margin-bottom: 20px;
+  padding-left: 30px;
+  font-size: 20px;
+}
+
+.color-box {
+  display: inline-block; 
+  margin: 10px;
+}
+
+.color {
+  width: 317px;
+  height: 118px;
+  padding: 10px;
+  color: black;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  box-sizing: border-box;
+
+  /* centrado interno */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center; 
+}
+
+.container p{
+  font-weight: 700;
+  font-size: 14px;
+}
+
+span{
+  font-size: 11px;
+}
+
+
+/*Fonts Styles */
+
+.fontbox{
+  display: flex; 
+  margin: 10px;
+  justify-content: space-around;
+  gap: 80px;
+}
+
+.sourcef {
+  font-family: 'Source Code Pro', monospace;
+}
+
+.poppins {
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+.nunitof {
+  font-family: 'Nunito Sans', monospace;
+}
+
+.nombrefuente{
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.t1{
+  font-weight: 200;
+  font-size: 10px;
+}
+
+.t2{
+  font-size: 10px;
+}
+
+.t3{
+  font-weight: 600;
+  font-size: 10px;
+}
+
+/* Text Styles */
+
+.stylebox{
+  display: flex; 
+  margin: 10px;
+  justify-content: space-around;
+  gap: 70px;
+}
+
+
+.textstyle{
+  text-align: left;
+  line-height: 9px;
+}
+
+
+.textstyle p {
+  font-size: 13px;
+}
+
+.maint{
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.tsubhead{
+  font-size: 15px;
+  font-weight: 600;
+}
+
+
+
